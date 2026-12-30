@@ -5,7 +5,6 @@
   <img src="./banner.png" width="100%" alt="Pixel Night Sky Banner"/>
 </div>
 
-<img src="./banner.png" width="100%" alt="Zulaika Anis Pixel Art Banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&pause=1200&color=C4A7E7&center=true&vCenter=true&width=650&lines=WELCOME+TO+MY+DIGITAL+WORLD;COMPUTER+SCIENCE+STUDENT;LEARNING+AND+CREATING;PRESS+START+TO+EXPLORE" />
 
