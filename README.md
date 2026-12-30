@@ -1,119 +1,147 @@
 
 <div align="center">
 
-# Hi, I'm Zulaika Anis 👋
+<!-- PIXEL ART HEADER -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Graphics+and+Multimedia;Aspiring+Developer;Always+Learning+and+Creating" alt="Typing SVG" />
+<img src="./banner.png" width="100%" alt="Zulaika Anis Pixel Art Banner"/>
 
-🎓 Universiti Teknologi Malaysia (UTM)
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&pause=1200&color=C4A7E7&center=true&vCenter=true&width=650&lines=WELCOME+TO+MY+DIGITAL+WORLD;COMPUTER+SCIENCE+STUDENT;LEARNING+AND+CREATING;PRESS+START+TO+EXPLORE" />
 
-**Computer Science | Graphics & Multimedia**
-
-![Profile Views](https://komarev.com/ghpvc/?username=zulaikaanis&color=blueviolet&style=flat-square)
-
-</div>
-
----
-
-## 💜 About Me
-
-Hi! I'm Zulaika Anis, a Computer Science student specialising in Graphics and Multimedia at Universiti Teknologi Malaysia (UTM).
-
-I am interested in exploring programming, multimedia technology, 3D design and creative digital solutions. I enjoy gaining practical experience through hands-on projects, workshops and continuous learning.
-
-- 🌱 Currently learning C++ and Unity
-- 🎨 Interested in graphics and multimedia technology
-- 🖨️ Exploring 3D printing and digital fabrication
-- 💻 Developing my programming and problem-solving skills
-- 🎯 Building my technical and creative portfolio
-
----
-
-## 🛠️ Technical Skills & Tools
-
-### Programming
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### Development Tools
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
-
-### Areas of Interest
-
-![Multimedia](https://img.shields.io/badge/Multimedia-A78BFA?style=for-the-badge)
-![3D Printing](https://img.shields.io/badge/3D_Printing-8B5CF6?style=for-the-badge)
-![AI](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge)
-![Digital Logic](https://img.shields.io/badge/Digital_Logic-6D28D9?style=for-the-badge)
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 📚 JomStudy | Proposed AI-powered adaptive student learning assistant with personalised learning materials, quizzes and performance analytics. |
-| 🎬 AI Video Production | Exploring AI-assisted video creation and multimedia storytelling. |
-| 🖨️ 3D Printing | Exploring 3D design, digital fabrication and practical applications. |
-| 💻 C++ Programming | Academic programming exercises involving loops, functions, arrays and problem-solving. |
-| 🎮 Unity | Exploring basic game development and interactive 3D environments. |
-
----
-
-## 🔍 Areas of Interest
-
-- Computer Graphics and Multimedia
-- Artificial Intelligence in Education
-- 3D Modelling and Digital Fabrication
-- Interactive Media and Game Development
-- Software Development
-
----
-
-## 🏅 Activities & Practical Experience
-
-- PC Assembly
-- 3D Printing Training
-- Industrial Technology Talks
-- AI Video Production
-- Multimedia Poster Design
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=zulaikaanis&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zulaikaanis&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
-
-<img src="https://streak-stats.demolab.com?user=zulaikaanis&theme=tokyonight&hide_border=true" width="70%" />
+![Player](https://img.shields.io/badge/PLAYER-ZULAIKA_ANIS-9370DB?style=for-the-badge)
+![Mode](https://img.shields.io/badge/MODE-LEARNING-C4A7E7?style=for-the-badge)
+![Visitors](https://komarev.com/ghpvc/?username=zulaikaanis&color=blueviolet&style=for-the-badge)
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 👾 PLAYER PROFILE
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=zulaikaanis&theme=tokyo-night&hide_border=true)](https://github.com/zulaikaanis)
+<img align="right" width="180" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Coding animation"/>
+
+```yaml
+Player: Zulaika Anis
+Class: Computer Science Student
+Specialisation: Graphics & Multimedia
+University: UTM
+Current Mode: Learning & Creating
+Mission: Turn ideas into reality
+```
+
+💜 💜 💜 💜 💜
+
+I'm a Computer Science student who enjoys exploring the intersection of technology, creativity and multimedia.
+
+My journey is about learning new skills, experimenting with ideas and gaining practical experience through meaningful projects.
+
+<br clear="both"/>
 
 ---
 
-## 🤝 Connect With Me
+## 🎒 SKILL INVENTORY
 
-[![GitHub](https://img.shields.io/badge/GitHub-zulaikaanis-181717?style=for-the-badge&logo=github)](https://github.com/zulaikaanis)
+<div align="center">
 
-<!-- Add your LinkedIn profile link here -->
+<img src="https://skillicons.dev/icons?i=cpp,unity,vscode,github&theme=dark" />
+
+<br/>
+
+![C++](https://img.shields.io/badge/C++-Learning-9370DB?style=flat-square&logo=cplusplus)
+![Unity](https://img.shields.io/badge/Unity-Exploring-9370DB?style=flat-square&logo=unity)
+![Multimedia](https://img.shields.io/badge/Multimedia-Creating-C4A7E7?style=flat-square)
+![3D Printing](https://img.shields.io/badge/3D_Printing-Exploring-B19CD9?style=flat-square)
+
+</div>
+
+---
+
+## 📜 QUEST LOG
+
+| Quest | Description | Status |
+|:---|:---|:---|
+| 📚 JomStudy | AI-powered adaptive learning assistant | Concept |
+| 💻 C++ Programming | Loops, functions, arrays and problem-solving | Learning |
+| 🎮 Unity | Interactive 3D environments | Exploring |
+| 🖨️ 3D Printing | Digital fabrication and design | Exploring |
+| 🎬 AI Video | Creative multimedia storytelling | Practising |
+
+---
+
+## 🗺️ WORLDS TO EXPLORE
+
+- 🌌 Computer Graphics
+- 🤖 Artificial Intelligence
+- 🎮 Game Development
+- 🧊 3D Modelling
+- 🎨 Multimedia Design
+- 💻 Software Development
+
+---
+
+## 🏆 EXPERIENCE UNLOCKED
+
+<div align="center">
+
+![PC Assembly](https://img.shields.io/badge/PC_ASSEMBLY-EXPERIENCE-7953A2?style=for-the-badge&logo=pcgamingwiki)
+
+![3D Printing](https://img.shields.io/badge/3D_PRINTING-TRAINING-9370DB?style=for-the-badge)
+
+![AI Video](https://img.shields.io/badge/AI_VIDEO-CREATIVE_PROJECT-C4A7E7?style=for-the-badge)
+
+![Industry Talk](https://img.shields.io/badge/INDUSTRY_TALKS-PARTICIPATION-8B5CF6?style=for-the-badge)
+
+</div>
+
+---
+
+## 📊 PLAYER STATISTICS
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=zulaikaanis&show_icons=true&theme=tokyonight&hide_border=true&bg_color=171321&title_color=C4A7E7&icon_color=C4A7E7" />
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zulaikaanis&layout=compact&theme=tokyonight&hide_border=true&bg_color=171321&title_color=C4A7E7" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=zulaikaanis&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 CONTRIBUTION QUEST
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=zulaikaanis&bg_color=171321&color=C4A7E7&line=9370DB&point=FFFFFF&hide_border=true" width="100%"/>
+
+<!-- Enable this after setting up the snake workflow:
+<img src="https://raw.githubusercontent.com/zulaikaanis/zulaikaanis/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+-->
+
+</div>
+
+---
+
+## 💌 MULTIPLAYER CONNECTION
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-zulaikaanis-9370DB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zulaikaanis)
+
+<!-- Insert your LinkedIn link here -->
+
+</div>
 
 ---
 
 <div align="center">
 
-### ✨ Learning, creating and improving one project at a time.
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&pause=1500&color=C4A7E7&center=true&width=500&lines=SAVE+POINT+REACHED;THANKS+FOR+VISITING;TO+BE+CONTINUED..." />
 
-Thank you for visiting my profile!
+### ✦ Every line of code is a new adventure ✦
+
+<img src="https://capsule-render.vercel.app/api?type=pixel&color=9370DB&height=70&section=footer" width="100%"/>
 
 </div>
