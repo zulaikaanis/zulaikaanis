@@ -1,7 +1,7 @@
 
 <div align="center">
-
-<!-- PIXEL ART HEADER -->
+  <img src="./banner.png" width="100%" alt="Pixel Night Sky Banner"/>
+</div>
 
 <img src="./banner.png" width="100%" alt="Zulaika Anis Pixel Art Banner"/>
 
